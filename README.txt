@@ -1,0 +1,4 @@
+TERRAPIN STATION / LOCAL PROTOTYPE
+Open index.html to test. For installable PWA, upload all files to a public GitHub repository, then Settings > Pages > Deploy from a branch > main / root. Open the resulting HTTPS URL in Safari and Add to Home Screen. Keep files together.
+This prototype stores everything in browser localStorage. No authentication, actual messaging between devices, server privacy, moderation, or shared uploads are implemented. Public/private labels are demonstrations only. Do not enter confidential data. Media is limited to 1.5 MB per file and browser storage limits apply.
+Next phase: Supabase Auth, database row-level security for membership and messages, private storage buckets, real-time subscriptions, blocking/reporting and moderation. Original or licensed art should replace any third-party-inspired assets before public commercial release.
